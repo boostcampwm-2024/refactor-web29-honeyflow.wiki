@@ -1,4 +1,4 @@
-### TEAM
+### 팀 문화
 
 * [🐝 팀 노션](https://psychedelic-pumpkin-26b.notion.site/HoneyFlow-12a9594041ea80fc9ae3d4cff0b6cc3a?pvs=4)
 * [🤝 그라운드 룰](그라운드-룰)
@@ -7,10 +7,11 @@
 * [⌛️ 그룹 회고](그룹-회고)
 * [⚒️ Git & Github 컨벤션](https://psychedelic-pumpkin-26b.notion.site/Git-GitHub-517a0a94079d4b7b8a714e0e47d0d387?pvs=4)
 
-### DOCS
+### 리팩토링
 
 * [🍯 우리의 리팩토링 목표](팀-빌딩)
+* [1️⃣ 1주차 진행 계획](1주차-계획)
 
-### DEV-NOTES
+### 개발 일지
 
-- [> 모든 개발일지 확인하기](https://psychedelic-pumpkin-26b.notion.site/3dde030a536943ccb00bf23dc6e0f17e?v=4febe33324d24b11bec471d1b9e34749&pvs=4)
+- [> 모든 개발 일지 확인하기](https://psychedelic-pumpkin-26b.notion.site/3dde030a536943ccb00bf23dc6e0f17e?v=4febe33324d24b11bec471d1b9e34749&pvs=4)
