@@ -20,7 +20,7 @@
 ### 릴리즈 노트
 
 * [📄 CS 리팩토링 2주차 결과](2주차-릴리즈-노트)
-
+* [📄 CS 리팩토링 3주차 결과](3주차-릴리즈-노트)
 ### 개발 일지
 
 - [> 모든 개발 일지 확인하기](https://psychedelic-pumpkin-26b.notion.site/3dde030a536943ccb00bf23dc6e0f17e?v=4febe33324d24b11bec471d1b9e34749&pvs=4)
